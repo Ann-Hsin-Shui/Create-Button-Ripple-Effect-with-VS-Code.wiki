@@ -1,0 +1,1 @@
+Dr. Sahand Ghavidel provides detailed instructions to create a button with a ripple effect. The project uses Visual Studio Code or "[VS Code](https://code.visualstudio.com/)", HTML, CSS, and JavaScript.
